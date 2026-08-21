@@ -9,6 +9,6 @@ test('Locators', async ({ page }) => {
     await page.reload();
     await page.goBack();
     await page.waitForLoadState();
-    await page.waitForTimeout(7000);
+    await page.waitForTimeout(8000);
     
 });
